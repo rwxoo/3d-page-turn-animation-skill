@@ -15,17 +15,9 @@
 
 [观看或下载完整动画（WebM，约27秒）](media/full-animation.webm)：包含闭合开书、两轮三幕循环和最终合书。
 
-### 闭合状态
+![完整立体书循环动画](media/preview.gif)
 
-![闭合的书本](media/book-closed.png)
-
-### 打开过程
-
-![书本打开过程](media/book-opening.png)
-
-### 完全展开
-
-![立体书完全展开](media/book-open.png)
+轻量自动循环预览：400×249，约2.2MB。高清版本请使用上方完整视频入口。
 
 以上为本 Skill 制作流程所对应项目的实际演示，不代表任意图片无需适配即可得到同样结果。
 
