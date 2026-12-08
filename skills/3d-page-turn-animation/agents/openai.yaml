@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D 翻页与立体书动画"
+  short_description: "按参考图制作与核验翻页、连续书脊、分层角色和立体折纸机关，排查动态杂边与循环问题"
+  default_prompt: "使用 $3d-page-turn-animation，根据我的文字描述或现有图片准备资产，制作完整翻页动画并完成本地对照验收。"
